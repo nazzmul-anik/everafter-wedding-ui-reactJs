@@ -1,18 +1,66 @@
-# React + Vite
+# EverAfter – Wedding UI Website 💍
 
-🔗 **Live Demo:** https://everafter-wedding-ui-react-js.vercel.app/
+**EverAfter** is a modern, elegant, and fully responsive **wedding-themed UI website** built with **React**.  
+This project focuses on **beautiful design, smooth animations, and clean UI structure**, inspired by real-world wedding websites.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Vercel Deployment:**  
+https://everafter-wedding-ui-react-js.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Project Highlights
 
-## Expanding the ESLint configuration
+- Elegant and romantic wedding UI design
+- Fully responsive layout for all devices
+- Smooth section-based animations
+- Clean and modern component structure
+- SPA navigation using React Router
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Features
+
+- Smooth animations across all sections
+- Reusable and modular React components
+- Styled using **Tailwind CSS**
+- Clean UI focused on visual experience
+- Optimized for performance and responsiveness
+
+---
+
+## 🛠️ Tech Stack
+
+- React
+- Tailwind CSS
+- JavaScript (ES6+)
+
+---
+
+## 🎨 Design Focus
+
+> This project is **UI and design oriented**.  
+> Emphasis is placed on:
+- Layout consistency
+- Typography
+- Animations
+- User experience
+
+---
+
+## 📸 Preview
+
+> Wedding-themed UI with elegant animations and modern layout.
+
+---
+
+## 📦 Installation & Setup
+
+```bash
+git clone https://github.com/your-username/everafter-wedding-ui-reactjs.git
+cd everafter-wedding-ui-reactjs
+npm install
+npm run dev

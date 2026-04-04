@@ -12,6 +12,9 @@ https://everafter-wedding-ui-react-js.vercel.app/
 
 ---
 
+<img width="1351" height="616" alt="image" src="https://github.com/user-attachments/assets/6ddb0a56-7e00-489b-a7f8-8780ef237522" />
+
+
 ## ✨ Project Highlights
 
 - Elegant and romantic wedding UI design
